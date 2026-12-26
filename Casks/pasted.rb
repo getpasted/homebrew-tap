@@ -1,6 +1,6 @@
 cask "pasted" do
-  version "1.3.0"
-  sha256 "548a697c3d16d4de800571c4e900ed7a0e5a1e6032aada9aeebab324c1cd67b5"
+  version "1.4.0"
+  sha256 "68f6c1ffaa42d2922817ec73db34d56a082f069f588af61b3e122b7cf3f81922"
 
   url "https://github.com/getpasted/pasted/releases/download/v#{version}/Pasted_#{version}_universal.dmg"
   name "Pasted"
